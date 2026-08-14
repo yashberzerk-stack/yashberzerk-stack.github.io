@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Yashwanth S — Bug bounty hunter, ethical hacker and security researcher from Chennai, India. Hall of Fame recognitions from Equifax, Tucows, ASSA ABLOY Americas and CoStar." />
+  <title>Yashwanth S — Bug Bounty Hunter</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050708'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='18' font-weight='bold' fill='%2300ffa3' text-anchor='middle'%3E%3E_%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand">yash<em>@</em>berzerk</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#stats">//stats</a>
+        <a href="#method">//method</a>
+        <a href="#work">//work</a>
+        <a href="#log">//log</a>
+        <a href="#me">//about</a>
+        <a href="#contact" class="nav-cta">contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="hero-inner">
+        <p class="hero-eyebrow">$ whoami</p>
+        <h1 class="hero-name">YASHWANTH <span class="s">S</span><span class="caret">_</span></h1>
+        <p class="hero-role">BUG BOUNTY HUNTER <span class="divider">/</span> ETHICAL HACKER <span class="divider">/</span> SECURITY RESEARCHER</p>
+        <p class="hero-sub">If it's online, I'm looking. If it's vulnerable, I'll find it.</p>
+        <div class="hero-cta">
+          <a href="#focus" class="btn btn-solid">VIEW THE ARSENAL</a>
+          <a href="#contact" class="btn btn-ghost">GET IN TOUCH</a>
+        </div>
+        <div class="hero-meta">
+          <span class="status"><i class="dot"></i>ACTIVELY HUNTING — OPEN TO OPPORTUNITIES</span>
+          <span>CHENNAI, INDIA · 13.0007° N, 80.2046° E</span>
+        </div>
+      </div>
+
+      <div class="terminal reveal">
+        <div class="terminal-head">
+          <span class="term-btn r"></span><span class="term-btn y"></span><span class="term-btn g"></span>
+          <span class="term-title">yash@berzerk: ~</span>
+        </div>
+        <div class="terminal-body" id="terminalBody">
+          <p class="term-line"><span class="prompt">yash@berzerk:~$</span> whoami</p>
+          <p class="term-line dim">yashberzerk :: bug bounty hunter, ethical hacker, security researcher</p>
+          <p class="term-line"><span class="prompt">yash@berzerk:~$</span> cat status.txt</p>
+          <p class="term-line dim">● actively hunting · 04 hall of fame · 03 validated vulns</p>
+          <p class="term-line"><span class="prompt">yash@berzerk:~$</span> <span id="typed" class="typed"></span><span class="caret">█</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section id="stats" class="section">
+      <div class="section-head reveal">
+        <p class="label">$ cat track-record.txt</p>
+        <h2>PROVEN. NOT PROMISED.</h2>
+      </div>
+      <div class="stats-feature">
+        <div class="stat feature reveal" data-target="04">
+          <p class="feature-kicker">RECOGNITION</p>
+          <p class="stat-num">04</p>
+          <p class="stat-label">HALL OF FAME RECOGNITIONS</p>
+        </div>
+        <div class="stat feature reveal" data-target="03">
+          <p class="feature-kicker">VALIDATION</p>
+          <p class="stat-num">03</p>
+          <p class="stat-label">VALIDATED VULNERABILITIES</p>
+        </div>
+      </div>
+      <p class="severity-head reveal">$ severity breakdown</p>
+      <div class="severity-grid">
+        <div class="stat severity reveal" data-target="00">
+          <p class="stat-num">00</p>
+          <p class="stat-label">CRITICAL</p>
+        </div>
+        <div class="stat severity reveal" data-target="00">
+          <p class="stat-num">00</p>
+          <p class="stat-label">HIGH</p>
+        </div>
+        <div class="stat severity reveal" data-target="02">
+          <p class="stat-num">02</p>
+          <p class="stat-label">MEDIUM</p>
+        </div>
+        <div class="stat severity reveal" data-target="01">
+          <p class="stat-num">01</p>
+          <p class="stat-label">LOW</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOCUS -->
+    <section id="focus" class="section">
+      <div class="section-head reveal">
+        <p class="label">$ nmap -sV --top-ports 10</p>
+        <h2>THE ARSENAL</h2>
+        <p class="sub">Where I hunt — and what I break on purpose.</p>
+      </div>
+      <div class="chips reveal">
+        <span>WEB APPLICATIONS</span>
+        <span>APIs</span>
+        <span>ACCESS CONTROL</span>
+        <span>AUTHENTICATION</span>
+        <span>BUSINESS LOGIC</span>
+        <span>RECONNAISSANCE</span>
+        <span>ATTACK-SURFACE DISCOVERY</span>
+        <span>KALI LINUX</span>
+        <span>CTF CHALLENGE DESIGN</span>
+      </div>
+    </section>
+
+    <!-- METHOD -->
+    <section id="method" class="section">
+      <div class="section-head reveal">
+        <p class="label">$ cat methodology.sh</p>
+        <h2>THE METHOD</h2>
+      </div>
+      <div class="method-grid">
+        <div class="method-card reveal">
+          <p class="method-num">01</p>
+          <h3>ENUMERATE</h3>
+          <p>Map the exposed surface, learn what exists, and understand the product before testing it.</p>
+        </div>
+        <div class="method-card reveal">
+          <p class="method-num">02</p>
+          <h3>CHALLENGE</h3>
+          <p>Test identity, permissions, workflows, and business rules at their boundaries.</p>
+        </div>
+        <div class="method-card reveal">
+          <p class="method-num">03</p>
+          <h3>COMMUNICATE</h3>
+          <p>Make findings reproducible, explain the impact clearly, and help the fix land through responsible disclosure.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <div class="section-head reveal">
+        <p class="label">$ ls -la ~/proof-of-work</p>
+        <h2>PROOF OF WORK</h2>
+        <p class="sub">Things I've actually built and documented — not just talked about.</p>
+      </div>
+      <div class="work-grid">
+        <a class="work-card reveal" href="https://github.com/yashberzerk-stack/Bug-Bounty-Portfolio/tree/main/Tools" target="_blank" rel="noopener">
+          <p class="work-num">01 / TOOLS</p>
+          <h3>BUILT THIS</h3>
+          <p>Python tools built from scratch for my own recon workflow — port scanner, subdomain enumeration, hash cracker (MD5/SHA-1/256/384/512), nmap automation + parser, OSINT scraper, and wordlist cleaner.</p>
+          <span class="work-link">VIEW ON GITHUB →</span>
+        </a>
+        <a class="work-card reveal" href="https://github.com/yashberzerk-stack/Bug-Bounty-Portfolio/tree/main/Labs" target="_blank" rel="noopener">
+          <p class="work-num">03 / LABS</p>
+          <h3>LEARNING LOG</h3>
+          <p>Documented walkthroughs — a PortSwigger IDOR lab, TryHackMe labs, and a recon methodology covering passive mapping to 4-phase subdomain enumeration. Then jumped into live hunting to learn bugs on real-world targets.</p>
+          <span class="work-link">READ THE LOGS →</span>
+        </a>
+        <div class="work-card ctf reveal">
+          <p class="work-num">02 / CTF</p>
+          <h3>CHALLENGE DESIGN — DOOMS CTF</h3>
+          <p class="ctf-intro">Self-built challenges for an Avengers: Doomsday themed inter-college CTF hosted at Jerusalem College of Engineering — spanning Easy, Medium and Hard tiers.</p>
+          <div class="ctf-cats">
+            <div class="ctf-cat">
+              <h4>WEB EXPLOITATION</h4>
+              <ul>
+                <li>Schrödinger's Realm — JWT algorithm confusion</li>
+                <li>Dooms Sigil — HTTP request smuggling (CL-TE)</li>
+                <li>Dooms Supply — LFI · gobuster · race condition</li>
+                <li>Shopping Website</li>
+              </ul>
+            </div>
+            <div class="ctf-cat">
+              <h4>CRYPTOGRAPHY</h4>
+              <ul>
+                <li>Twin-Timeline Jump — dual prime</li>
+                <li>Low-Density Knapsack</li>
+              </ul>
+            </div>
+            <div class="ctf-cat">
+              <h4>FORENSICS</h4>
+              <ul>
+                <li>The Doomsday Fragment — PCAP → QR</li>
+                <li>Notes Pro Max — access logs</li>
+                <li>Dumb Mad — memory dump</li>
+                <li>Doom's Heat Signature — thermal exfil</li>
+              </ul>
+            </div>
+          </div>
+          <div class="ctf-links">
+            <a href="https://medium.com/@freefirepakistanyqsh/dooms-ctf-notes-pro-max-4d75b99b48d9" target="_blank" rel="noopener">WRITE-UP: NOTES PRO MAX →</a>
+            <a href="https://medium.com/@freefirepakistanyqsh/dooms-ctf-schrodingers-realm-4dfda1b7f35e" target="_blank" rel="noopener">WRITE-UP: DOOMS SIGIL →</a>
+            <a href="https://github.com/yashberzerk-stack/Bug-Bounty-Portfolio/tree/main/CTF" target="_blank" rel="noopener">VIEW ON GITHUB →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECOGNITION -->
+    <section id="log" class="section">
+      <div class="section-head reveal">
+        <p class="label">$ cat disclosures.log</p>
+        <h2>RESPONSIBLE DISCLOSURES</h2>
+        <p class="sub">Findings acknowledged and fixed by organizations that took security seriously.</p>
+      </div>
+      <div class="log-grid reveal">
+        <a class="log-card" href="https://www.equifax.com" target="_blank" rel="noopener" title="Equifax">
+          <img class="log-img" src="images/equifax.svg" alt="Equifax" />
+        </a>
+        <a class="log-card" href="https://www.tucows.com" target="_blank" rel="noopener" title="Tucows">
+          <img class="log-img" src="images/tucows.svg" alt="Tucows" />
+        </a>
+        <a class="log-card" href="https://www.assaabloy.com" target="_blank" rel="noopener" title="ASSA ABLOY Americas">
+          <img class="log-img" src="images/assaabloy.svg" alt="ASSA ABLOY Americas" />
+        </a>
+        <a class="log-card" href="https://www.costar.com" target="_blank" rel="noopener" title="CoStar">
+          <img class="log-img" src="images/costar.svg" alt="CoStar" />
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="me" class="section">
+      <div class="section-head reveal">
+        <p class="label">$ cat about.yaml</p>
+        <h2>BEHIND THE SCREEN</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <p class="about-kicker">EDUCATION</p>
+          <h3>B.E. COMPUTER SCIENCE &amp; ENGINEERING</h3>
+          <p class="about-line">Specialization: <strong>Cyber Security</strong></p>
+          <p class="about-line">Jerusalem College of Engineering, Chennai</p>
+          <p class="about-line">2025 — 2029</p>
+        </div>
+        <div class="about-card reveal">
+          <p class="about-kicker">COMMUNITY</p>
+          <h3>VICE PRESIDENT, CYBER NEXUS CLUB</h3>
+          <ul class="about-list">
+            <li>Creating CTF challenges</li>
+            <li>Organizing cybersecurity events</li>
+            <li>Supporting hands-on security learning</li>
+            <li>Growing the college cyber community</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="section-head reveal">
+        <p class="label">$ traceroute you</p>
+        <h2>FOUND A FLAW?<br />LET'S TALK.</h2>
+      </div>
+      <div class="contact-body reveal">
+        <a class="contact-mail" href="mailto:yashwanthsanthanam@gmail.com">yashwanthsanthanam@gmail.com</a>
+        <div class="contact-socials">
+          <a href="https://linkedin.com/in/yashwanth-s-647736378/" target="_blank" rel="noopener">LINKEDIN</a>
+          <a href="https://github.com/yashberzerk-stack/Bug-Bounty-Portfolio" target="_blank" rel="noopener">GITHUB</a>
+          <a href="https://hackerone.com/yashberzerk" target="_blank" rel="noopener">HACKERONE</a>
+          <a href="https://medium.com/@freefirepakistanyqsh" target="_blank" rel="noopener">MEDIUM</a>
+        </div>
+        <p class="contact-note">Response time: faster than your patching schedule.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Yashwanth S · built for the hunt</p>
+    <p class="footer-mono">$ echo "stay curious"</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
